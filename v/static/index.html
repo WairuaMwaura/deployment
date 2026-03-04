@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Clients</title>
+  <!--
+  Load the JS file -->
+  <script src="app.js"></script>
+</head>
+<body>
+  <h2>JavaScript calling Python (FastAPI)</h2>
+  <!--
+  Input for month -->
+  <input type="number" id="month" placeholder="Enter month" required>
+  <br><br>
+  <!--
+  Input for year -->
+  <input type="number" id="year" placeholder="Enter year" required>
+  <br><br>
+  <!--
+  Button that runs the JS function -->
+  <button onclick="get_active_clients()">Send to Python</button>
+  <br><br>
+  <!--
+  Where result will be displayed -->
+  <div id="output"></div>
+</body>
+</html>

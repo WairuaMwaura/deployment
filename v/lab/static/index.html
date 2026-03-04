@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculator</title>
+  <!--
+  Load the JS file -->
+  <script src="app.js"></script>
+</head>
+<body>
+
+  <h2>JavaScript calling Python (FastAPI)</h2>
+  <!--
+  Input for first number -->
+  <input type="number" id="valueA" placeholder="Enter first number">
+  <br><br>
+  <!--
+  Input for second number -->
+  <input type="number" id="valueB" placeholder="Enter second number">
+  <br><br>
+  <!--
+  Button that runs the JS function -->
+  <button onclick="callPythonAPI()">Send to Python</button>
+  <br><br>
+  <!--
+  Where result will be displayed -->
+  <div id="output"></div>
+
+</body>
+</html>
